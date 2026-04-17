@@ -144,7 +144,3 @@ Streams process status updates via Server-Sent Events.
 - Vue 3 Composition API
 - Real-time updates without polling
 - Automatic cleanup of EventSource connections
-
-## License
-
-This project is for demonstration purposes.

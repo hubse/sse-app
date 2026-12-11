@@ -57,7 +57,7 @@ SSE-quarkus/
 └── README.md               # This file
 ```
 
-## Setup and Running
+## Prerequisites and Setup
 
 ### Prerequisites
 - Java 17 or higher
